@@ -1,0 +1,18 @@
+{
+  "ticker": "AAPL",
+  "LinearRegression": {
+    "RMSE": 0.7645,
+    "MAE": 0.5965,
+    "MAPE": 0.2993
+  },
+  "RandomForest": {
+    "RMSE": 22.485,
+    "MAE": 14.1365,
+    "MAPE": 6.2257
+  },
+  "LSTM": {
+    "RMSE": 6.9136,
+    "MAE": 5.4359,
+    "MAPE": 2.61
+  }
+}
